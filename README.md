@@ -1,2 +1,2 @@
-# TutSokunVatanak
+# Nak
 Digital lit class assignment
