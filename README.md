@@ -12,3 +12,5 @@ I enjoy riding bikes and playing games, all type of genre of games.
 -Zotero: for papers citation and source findings
 -NotebookLM: Save sources and summarize file studies
 -Perplexity: AI used for research and finding sources to questions
+## Contacts
+https://t.me/naknakfr
